@@ -1,0 +1,14 @@
+services:
+  ddns:
+    image: favonia/cloudflare-ddns:latest
+    container_name: cloudflare-ddns
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      - CLOUDFLARE_API_TOKEN=${API_KEY}
+      - DOMAINS=angelstacks.com,*.angelstacks.com
+      - PROXIED=false
+      - IP6_PROVIDER=none
+      - UPDATE_CRON=@every 5m
+      - DELETE_ON_STOP=false
+networks: {}

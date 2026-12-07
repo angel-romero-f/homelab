@@ -1,0 +1,11 @@
+*
+!*/
+!.gitignore
+!README.md
+!*/README.md
+!*/compose.yaml
+!*/compose.yml
+!*/docker-compose.yaml
+!*/docker-compose.yml
+!*/.env.example
+ngnix/letsencrypt/
